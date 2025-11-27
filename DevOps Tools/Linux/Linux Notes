@@ -98,3 +98,37 @@ lscpu                   # CPU architecture info
 lsblk                   # Block devices
 who                     # Who is logged in
 
+# Linux Networking Commands Cheat Sheet
+## Interface Information
+- ip addr
+- ip link
+- ip route
+- ifconfig
+## Connectivity
+- ping
+- traceroute / tracepath
+- mtr
+## DNS
+- nslookup
+- dig
+- host
+## Diagnostics
+- ss
+- netstat
+- tcpdump
+- tshark
+## Services & Ports
+- nmap
+- nc (netcat)
+## Remote Access & Transfer
+- ssh
+- scp
+- rsync
+- wget / curl
+## Network Managers
+- nmcli
+- nmtui
+## Firewall
+- ufw
+- firewalld
+- iptables
