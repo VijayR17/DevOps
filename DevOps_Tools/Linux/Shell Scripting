@@ -50,7 +50,6 @@ Run as:
 backup_folder="/backup"
 source_folder="/home/user/documents"
 timestamp=$(date +%Y%m%d_%H%M%S)
-
 mkdir -p $backup_folder
 tar -czf $backup_folder/backup_$timestamp.tar.gz $source_folder
 
