@@ -114,7 +114,7 @@ who                     # Who is logged in
 - host
 ## Diagnostics
 - ss
-- netstat
+- netstat.
 - tcpdump
 - tshark
 ## Services & Ports
